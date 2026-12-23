@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Brief",
+  "description": "Live market and competitor research brief generator powered by Google Search grounding with cited facts, recent news, and comparison tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
